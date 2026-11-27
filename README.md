@@ -1,7 +1,5 @@
 # ResearchTree
 
-> **ResearchTree** · [Research-Trellis](https://github.com/lyuzhenhong/Research-Trellis) · [Research-Skills](https://github.com/lyuzhenhong/Research-Skills) · [BlackHole-Env-Agent](https://github.com/lyuzhenhong/BlackHole-Env-Agent)
-
 **A tree-structured, human-agent collaborative research workflow for organizing, understanding, verifying, and advancing long-horizon scientific research.**
 
 ## Why ResearchTree?
