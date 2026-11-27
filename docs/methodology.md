@@ -1,6 +1,6 @@
 # ResearchTree Methodology
 
-`ResearchTree` treats a scientific project as an evolving, human-understandable Markdown tree rather than an ephemeral chat transcript or a software-engineering ticket backlog.
+Building on the Markdown-tree workflow demonstrated in [*Vibe physics: The AI grad student*](https://www.anthropic.com/research/vibe-physics), `ResearchTree` organizes open-ended theoretical research so high-speed coding agents remain legible to the physicist—separating global physical assumptions, active derivations, numerical execution, and adversarial cross-checks while anchoring human scientific taste at explicit decision gates.
 
 ## 1. Entry Gate: Idea Check Before Formal Tree Construction
 

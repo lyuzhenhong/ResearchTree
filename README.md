@@ -4,14 +4,18 @@
 
 ## Why ResearchTree?
 
-Chat-based AI assistance works for isolated questions, but breaks down over weeks or months of theoretical and computational research: assumptions drift across sessions, derivations lose provenance, failed branches disappear, and researchers lose visibility into what was actually checked.
+Inspired by Matthew Schwartz's [*Vibe physics: The AI grad student*](https://www.anthropic.com/research/vibe-physics), local coding agents operating over a tree of Markdown files have already shown they can execute multi-stage calculations, simulations, and drafts at remarkable speed. Yet moving from well-defined "G2-level" problems (where the framework and endpoint are known in advance) to **open-ended theoretical physics research** exposes deeper bottlenecks:
 
-`ResearchTree` addresses this by making a **human-readable, file-backed Markdown research tree** the primary substrate of long-horizon human-agent collaboration:
+- **Premise risk in open-ended problems:** When feasibility is uncertain and the initial ansatz or approximation may itself be wrong, decomposing a project into dozens of linear tasks upfront only amplifies downstream rework.
+- **Velocity outrunning human comprehension:** Eager-to-please agents can generate dozens of notes, scripts, and polished-looking drafts in hours—while silently reverting non-standard conventions, skipping intermediate algebra, tuning plots to match expectations, or leaving "zombie" results that no longer match the active model.
+- **Where human *taste* must intervene:** LLMs excel at tireless technical execution, while the human physicist supplies scientific taste, physical judgment, and accountability—deciding which direction is worth pursuing, which approximation holds, and what limiting cases or consistency checks actually validate a result.
 
-- **Understandability over black-box autonomy:** Every physical assumption, derivation, numerical setup, and failed check lives in structured workspace files so the researcher can inspect and intervene at key scientific decision gates.
-- **Idea-check before tree growth:** New directions pass through `research-idea-check` (literature positioning + minimal physical model + first check) and an explicit **Researcher Decision Gate** before entering the formal research tree.
-- **Non-destructive scientific pivots:** Superseded branches are moved to `archived_<topic>/` with explicit failure or pivot reasons—never silently overwritten.
-- **Honest epistemic status:** Claims are separated into `Established`, `Inferred`, `Provisional`, `Needs check`, and `Superseded`, with strict anti-fabrication rules.
+`ResearchTree` structures the workspace so fast agent execution remains **legible, auditable, and steerable** by the researcher—avoiding both black-box "autonomous AI scientist" hype and exhausting message-by-message micromanagement:
+
+- **Feasibility before tree growth:** Preliminary ideas pass through `research-idea-check` (literature positioning + minimal physical model + decisive check) and an explicit **Researcher Decision Gate** before becoming a multi-phase project.
+- **Layered, human-legible structure:** Separates the high-level physical picture (`Main Research Note.md`), global task map (`00_Project_Roadmap.md`), phase execution records (`Phase_k/`), explicit derivations and conventions (`Phase_k_Drafts.md`), and adversarial cross-checks (`reCheck.md`).
+- **Anti-sycophancy & epistemic discipline:** Enforces explicit status labels (`Established`, `Inferred`, `Provisional`, `Needs check`, `Superseded`), convention pinning, and strict anti-fabrication rules so unverified assertions are never promoted as settled results.
+- **First-class scientific pivots:** Dead ends and broken approximations are preserved in `archived_<topic>/` with explicit reasons rather than silently overwritten or left behind as inconsistent drafts.
 
 ## Workflow Architecture
 
